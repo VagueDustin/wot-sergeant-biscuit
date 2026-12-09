@@ -203,7 +203,7 @@ The spotted mod needs no setting: the whistle plays on every sixth sense trigger
 
 ### Got Hollow Bell too?
 
-[Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) is the other crew voice by the same author. **Install as many voices as you like and pick one in Settings > Sound.** Each one only speaks while it's the voice you picked, so they never talk over each other.
+[Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) is my other crew voice. **Install as many voices as you like and pick one in Settings > Sound.** Each one only speaks while it's the voice you picked, so they never talk over each other.
 
 **Only one sixth-sense add-on can be installed at a time**, because both replace the same spotted sound and icon. If Hollow Bell's is already installed, the installer asks whether to swap it for Sergeant Biscuit's or keep it. Whichever one you keep, its spoken "spotted" line stays quiet while the other girl is your crew voice; the sound and icon still play.
 
@@ -291,7 +291,7 @@ Intros only play while Sergeant Biscuit is your crew voice, and only if you load
 
 ## Credits and license
 
-- **Sergeant Biscuit** is an original character by VagueDustin. Character, art, voice lines, voice design and the spotted sticker are © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
+- **Sergeant Biscuit** is an original character of mine. Character, art, voice lines, voice design and the spotted sticker are © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
 - Sound banks built with [Audiokinetic Wwise](https://www.audiokinetic.com).
 - *World of Tanks* is a trademark of Wargaming. This is an unofficial fan mod, not made, endorsed or supported by Wargaming. It changes sound and interface files only and gives no gameplay advantage beyond what the stock sixth sense already shows.
 
