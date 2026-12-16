@@ -39,6 +39,7 @@ She's a petite, loud, slightly clumsy shiba sergeant who calls you Commander, ce
 - **160 more tanks.** She now knows the 200 most played tanks (NA, December 2026), up from 40, each with three countdown intros and three kill lines written around its reputation and its memes. Her lines for the first 40 are unchanged. See [The 200 tanks she knows](#the-200-tanks-she-knows).
 - **Rarer kills come first.** With 200 tanks her tank line would fire on almost every kill, so your third kill and kills by ramming, by fire or from 400 m away now get their own line first.
 - **1.1.1:** she stays quiet when voice notifications are off. Before, her own lines could still play with voices switched off or the voice volume at zero.
+- **1.1.2:** she no longer starts a line after you mute her. Before, if you turned voice notifications off or the voice volume to zero while one of her lines was waiting its turn, that line could still play.
 
 ## Hear her
 
@@ -82,9 +83,9 @@ Three separate `.wotmod` files. **The crew voice works on its own.** Add the Spo
 
 | Mod | What it does |
 |---|---|
-| **Crew voice**<br><sub>`vaguedustin.sergeantbiscuit_voice_1.1.1.wotmod`, about 94 MB</sub> | Adds **Sergeant Biscuit** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros, tank lines and situational lines. |
-| **Spotted**<br><sub>`vaguedustin.sergeantbiscuit_sixthsense_1.1.1.wotmod`, under 1 MB</sub> | When you're spotted, a drill whistle sounds instantly and she says so, and the light bulb icon becomes Sergeant Biscuit herself. Works with whatever crew voice you use. |
-| **Subtitles**<br><sub>`vaguedustin.sergeantbiscuit_subtitles_1.1.1.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
+| **Crew voice**<br><sub>`vaguedustin.sergeantbiscuit_voice_1.1.2.wotmod`, about 94 MB</sub> | Adds **Sergeant Biscuit** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros, tank lines and situational lines. |
+| **Spotted**<br><sub>`vaguedustin.sergeantbiscuit_sixthsense_1.1.2.wotmod`, under 1 MB</sub> | When you're spotted, a drill whistle sounds instantly and she says so, and the light bulb icon becomes Sergeant Biscuit herself. Works with whatever crew voice you use. |
+| **Subtitles**<br><sub>`vaguedustin.sergeantbiscuit_subtitles_1.1.2.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
 
 - **All 55 stock crew events** voiced: shots, penetrations, ricochets, non-pens, module and crew damage, fires, kills, ammo rack, base capture and the rest. A selectable voice has to cover every event or the missing ones go silent, so none are skipped.
 - **Several takes per event**, shuffled so you don't hear the same line twice in a row.
@@ -200,9 +201,9 @@ Installing by hand? Copy the same `.wotmod` files into `Aslain_custom_mods\mods\
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.sergeantbiscuit_voice_1.1.1.wotmod
-      vaguedustin.sergeantbiscuit_sixthsense_1.1.1.wotmod    (optional)
-      vaguedustin.sergeantbiscuit_subtitles_1.1.1.wotmod     (optional)
+      vaguedustin.sergeantbiscuit_voice_1.1.2.wotmod
+      vaguedustin.sergeantbiscuit_sixthsense_1.1.2.wotmod    (optional)
+      vaguedustin.sergeantbiscuit_subtitles_1.1.2.wotmod     (optional)
 ```
 
 > [!IMPORTANT]
